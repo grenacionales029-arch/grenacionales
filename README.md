@@ -17,7 +17,7 @@ Hi, I'm Grezia Joy Nacionales, a Helpdesk Analyst with 5+ years in technical sup
 ## Engineering Projects
  
 ### TresServe: Application for Skilled Workers
-- **What it is:** A prototype app that connects customers with skilled workers in Poblacion Tres. It works like Angkas or Joyride, but for services such as plumbing, manicure and pedicure.
+- **What it is:** A prototype app that connects customers with skilled workers in Poblacion Tres. It works like Angkas or Joyride, but for services such as plumbing, manicure, pedicure and other services.
 - **Why I built it:** I proposed it as my thesis idea for Design Project 1. Many skilled workers have excellent practical skills but no formal education, so they struggle to find customers. The app gives them a way to be found and booked, and gives customers a trusted way to find them.
 - **Main features:** Worker profiles, searching for a worker, and booking a service.
 - **My role:** I created the application myself.
